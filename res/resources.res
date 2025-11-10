@@ -1,0 +1,1 @@
+IMAGE mooch "mooch.bmp" 0
